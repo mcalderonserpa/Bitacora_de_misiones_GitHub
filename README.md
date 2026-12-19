@@ -78,5 +78,17 @@ Completa la siguiente reflexión:
 3. ¿A qué me comprometo?
    A darle la importancia que merecen mis emociones siempre que me encuentre en situaciones que me puedan llevar al limite.
 
-   
+## Misión 7 Cambio de requerimientos / mi versión profesional: 15 de diciembre (Adaptabilidad-Release 1.0)
+Esta misión integra dos entregas:
 
+### Mi aprendizaje continuo
+*Escribe una tecnología o habilidad que te comprometes a aprender de manera autónoma durante los próximos tres meses.
+*
+
+- En los próximos tres meses aprenderé sobre criptografía para integrar mis conocimientos en matemáticas y tecnologia.
+- Para hacerlo comenzaré retomando mis fundamentos de teoría de números y algebra lineal para luego aprender sobre como estos se integran en la tecnología. 
+
+### Mi versión profesional
+*Registra una reflexión sobre tu desempeño, los aprendizajes que identificaste y cómo estas habilidades contribuirán a tu desarrollo profesional durante la etapa productiva.*
+
+Durante estas siete misiones pude ver con más claridad cuáles son mis fortalezas y qué aspectos debo seguir trabajando. Me di cuenta de que suelo mantener la calma en momentos difíciles, analizo los problemas antes de actuar, intento explicar las cosas de forma clara según con quién hable y no tengo problema en guiar al equipo cuando mis conocimientos pueden sumar. También identifiqué que necesito organizarme mejor al planificar en grupo, prestar más atención a mis emociones cuando estoy cansado o preocupado y revisar con frecuencia cómo estoy haciendo mi trabajo. Todo esto me servirá en mi etapa productiva para trabajar de forma más equilibrada, tomar decisiones guiadas por mis valores, entender mejor a los demás y seguir aprendiendo por mi cuenta, como con la criptografía, para adaptarme a lo que venga.
