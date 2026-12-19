@@ -35,8 +35,19 @@ Como SCRUM master, me encargue de delegar tareas de forma eficiente para garanti
 2. ¿Cómo lo apliqué?
    Al realizar la actividad de trabajo colaborativo y posteriormente reflexionar sobre está pude darme cuenta de aquello que fallo y puede mejorar.
 3. ¿A qué me comprometo?
-   A lo largo de mi etapa productiva practicare la reflexión continua y consciente de lo que sucede en el trabajo.
+   A lo largo de mi etapa productiva practicaré la reflexión continua y consciente de lo que sucede en el trabajo.
 
+# Misión 4 Traducir codigoo a personas: 10 de diciembre (Comunicación eficaz)
+*Escribe qué cambiarás o mejorarás en tu manera de comunicarte con clientes y compañeros de trabajo durante tu etapa productiva. Plantea acciones concretas que puedas implementar para comunicarte de manera más clara, asertiva y efectiva.*
+
+Como persona que es consciente de como comunicarse de forma asertiva y efectiva, tengo claro que para comunicarme con clientes o compañeros de trabajo debo usar analogías o simplificar la lógica de aquello que quiero comunicar, siempre que la situación lo requiera.
+
+1. ¿Qué aprendí?
+   La comunicación no depende únicamente de entregar información a otra persona, también es necesario entender de que forma las otras personas perciben o interpretan dicha información. 
+2. ¿Cómo lo apliqué?
+   Vi y di retroalimentación de situaciones donde compañeros tuvieron que explicar conceptos técnicos a personas que quizá no contaban con los conocimientos iniciales para una explicación totalmente técnica. 
+3. ¿A qué me comprometo?
+   Siempre que me enfrente a una situación donde tenga que explicar algún conocimiento técnico tendré en cuenta las capacidades y limitaciones de los oyentes.
 
 
 
