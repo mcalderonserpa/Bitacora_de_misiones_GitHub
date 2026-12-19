@@ -24,3 +24,19 @@ En algún encargo o tarea asignada a nuestro grupo de trabajo en donde se requie
    tuve que pensar en como se verían reflejadas mis habilidades del liderazgo en un entorno laboral.
 3. ¿A qué me comprometo?
    Cuando tenga que desempeñar roles de liderazgo buscare adaptar mi forma de liderar con aquellas personas o métodos que sean mas compatibles.
+
+## Misión 3 Daily y retrospectiva: 9 de diciembre (Trabajo en equipo)
+*Teniendo en cuenta el rol que desempeñaste durante la actividad (Product Owner, Scrum Master, Desarrollador o QA), realiza una reflexión sobre tu participación y responde: ¿Qué aporté al equipo?, ¿Qué debo mejorar para contribuir mejor al trabajo colectivo?*
+
+Como SCRUM master, me encargue de delegar tareas de forma eficiente para garantizar la realización de la actividad. Para contribuir mejor al trabajo colectivo necesito un ambiente de trabajo mas controlado donde se pueda hacer una buena planificación. 
+
+1. ¿Qué aprendí?
+   El trabajo colaborativo exige tener la capacidad de reflexión sobre como trabaje para que de esta manera pueda mejorar mis contribuciones. 
+2. ¿Cómo lo apliqué?
+   Al realizar la actividad de trabajo colaborativo y posteriormente reflexionar sobre está pude darme cuenta de aquello que fallo y puede mejorar.
+3. ¿A qué me comprometo?
+   A lo largo de mi etapa productiva practicare la reflexión continua y consciente de lo que sucede en el trabajo.
+
+
+
+
