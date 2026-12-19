@@ -12,3 +12,15 @@
    Fui puesto en situaciones hipotéticas del diario vivir productivo donde se ponen a prueba mis valores como persona.
 3. ¿A qué me comprometo?
    A actuar de forma consciente y acorde con mi ética y valores.
+   
+## Misión 2 Tech lead por un dia: 7 de diciembre (Liderazgo)
+*Describe una situación que podrías enfrentar durante tu etapa productiva en la que tengas la oportunidad de ejercer liderazgo sin ocupar un cargo formal. Explica qué harías para afrontar esa situación e identifica qué tipo de liderazgo aplicarías.*
+
+En algún encargo o tarea asignada a nuestro grupo de trabajo en donde se requiera algún conocimiento o guía técnica en matemáticas que facilite el trabajo de nuestro grupo de trabajo podría tomar el liderazgo del equipo con tal de desempeñar de forma exitosa dicho encargo.
+
+1. ¿Qué aprendí?
+   Existen distintos tipos de liderazgo y aquel al que soy mas afín es del tipo Laissez-Faire.
+2. ¿Cómo lo apliqué?
+   tuve que pensar en como se verían reflejadas mis habilidades del liderazgo en un entorno laboral.
+3. ¿A qué me comprometo?
+   Cuando tenga que desempeñar roles de liderazgo buscare adaptar mi forma de liderar con aquellas personas o métodos que sean mas compatibles.
