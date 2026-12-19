@@ -61,6 +61,22 @@ Aprendí que en la resolución de problemas es muy importante conocer y entender
 3. ¿A qué me comprometo?
    A detenerme y analizar cada problema que se presente en mi etapa productiva antes de hacer algo al respecto.
 
+## Misión 6 Debugging de la vida real: 11 de diciembre (Resolución de problemas)
+*Describe una situación, emoción o comportamiento que identificaste durante la actividad. Completa la siguiente reflexión: Cuando me enfrento a una situación difícil, normalmente… Mi reacción habitual es… Una acción concreta que puedo implementar para gestionar mejor mis emociones es…*
 
+Al momento de realizar la actividad reconocí ciertos sentimientos como lo son el cansancio y la preocupación por situaciones personales que me rodean.
+Completa la siguiente reflexión:
 
+- Cuando me enfrento a una situación difícil, normalmente intento planear la mejor manera de afrontar las cosas.
+- Mi reacción habitual es actuar de forma calmada.
+- Una acción concreta que puedo implementar para gestionar mejor mis emociones es reconocer mis sentimientos si siento un bloqueo de algún tipo.
+  
+1. ¿Qué aprendí?
+   Las emociones juegan un papel importante en mi forma de relacionarme en los demás e incluso afecta mis capacidades laborales.
+2. ¿Cómo lo apliqué?
+   Ante la frustración a la hora de realizar los ejercicios seguí adelante con mi grupo tratando de solucionar todos los problemas que aparecían en el camino sin descargar mis emociones de forma negativa en el grupo.
+3. ¿A qué me comprometo?
+   A darle la importancia que merecen mis emociones siempre que me encuentre en situaciones que me puedan llevar al limite.
+
+   
 
