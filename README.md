@@ -37,7 +37,7 @@ Como SCRUM master, me encargue de delegar tareas de forma eficiente para garanti
 3. ¿A qué me comprometo?
    A lo largo de mi etapa productiva practicaré la reflexión continua y consciente de lo que sucede en el trabajo.
 
-# Misión 4 Traducir codigoo a personas: 10 de diciembre (Comunicación eficaz)
+## Misión 4 Traducir codigoo a personas: 10 de diciembre (Comunicación eficaz)
 *Escribe qué cambiarás o mejorarás en tu manera de comunicarte con clientes y compañeros de trabajo durante tu etapa productiva. Plantea acciones concretas que puedas implementar para comunicarte de manera más clara, asertiva y efectiva.*
 
 Como persona que es consciente de como comunicarse de forma asertiva y efectiva, tengo claro que para comunicarme con clientes o compañeros de trabajo debo usar analogías o simplificar la lógica de aquello que quiero comunicar, siempre que la situación lo requiera.
@@ -48,6 +48,19 @@ Como persona que es consciente de como comunicarse de forma asertiva y efectiva,
    Vi y di retroalimentación de situaciones donde compañeros tuvieron que explicar conceptos técnicos a personas que quizá no contaban con los conocimientos iniciales para una explicación totalmente técnica. 
 3. ¿A qué me comprometo?
    Siempre que me enfrente a una situación donde tenga que explicar algún conocimiento técnico tendré en cuenta las capacidades y limitaciones de los oyentes.
+
+## Misión 5 Debugging de la vida real: 11 de diciembre (Resolución de problemas)
+*Escribe qué aprendiste durante la actividad sobre la resolución de problemas en equipo y cómo aplicarás ese aprendizaje durante tu etapa productiva. Responde: ¿Qué aprendí?, ¿Cómo lo aplicaré?*
+
+Aprendí que en la resolución de problemas es muy importante conocer y entender la totalidad de las partes en disputa. Siempre que me encuentre con algún problema o conflicto voy a analizarlo en vez de actuar impulsivamente.
+
+1. ¿Qué aprendí?
+   Un problema puede ser de distintas naturalezas y por tanto exige soluciones diferentes en cada caso.
+2. ¿Cómo lo apliqué?
+   En el ejercicio de construir refranes tuve que negociar y tratar de buscar alguna forma de llegar al beneficio mutuo para lograr avanzar.
+3. ¿A qué me comprometo?
+   A detenerme y analizar cada problema que se presente en mi etapa productiva antes de hacer algo al respecto.
+
 
 
 
